@@ -508,6 +508,14 @@ ESP32_BOARD_PINS = {
     },
     "denky_d4": {"RX": 8, "LED": 14},
     "esp-wrover-kit": {},
+    "esp32-c3-devkitc-02": {
+        "TX": 21,
+        "RX": 20,
+    },
+    "esp32-c3-devkitm-1": {
+        "TX": 21,
+        "RX": 20,
+    },
     "esp32-devkitlipo": {},
     "esp32-evb": {
         "BUTTON": 34,
